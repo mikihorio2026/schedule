@@ -1,0 +1,115 @@
+[
+    {
+        "id": "6b2012bdcb1fa",
+        "memberId": "miki",
+        "date": "2026-12-23",
+        "slots": [
+            "19:00"
+        ]
+    },
+    {
+        "id": "6b207b41d9caf",
+        "memberId": "asumi",
+        "date": "2026-12-16",
+        "slots": [
+            "19:00",
+            "20:00"
+        ]
+    },
+    {
+        "id": "6b207b560bf2d",
+        "memberId": "daito",
+        "date": "2026-12-15",
+        "slots": [
+            "19:00",
+            "20:00",
+            "21:00"
+        ]
+    },
+    {
+        "id": "6b2086abc8696",
+        "memberId": "moorii",
+        "date": "2026-12-16",
+        "slots": [
+            "20:00"
+        ]
+    },
+    {
+        "id": "6b2086dbaa978",
+        "memberId": "mutsuking",
+        "date": "2026-12-24",
+        "slots": [
+            "20:00",
+            "21:00"
+        ]
+    },
+    {
+        "id": "6b20873f6e1a5",
+        "memberId": "daito",
+        "date": "2026-12-23",
+        "slots": [
+            "19:00",
+            "21:00"
+        ]
+    },
+    {
+        "id": "6b208753be8d0",
+        "memberId": "kouichi",
+        "date": "2026-12-16",
+        "slots": []
+    },
+    {
+        "id": "6b208ac4aeeb6",
+        "memberId": "kou",
+        "date": "2026-12-23",
+        "slots": [
+            "19:00",
+            "20:00",
+            "21:00"
+        ]
+    },
+    {
+        "id": "6b208ad0bf1ab",
+        "memberId": "mikarinko",
+        "date": "2026-12-23",
+        "slots": [
+            "19:00",
+            "20:00"
+        ]
+    },
+    {
+        "id": "6b21e447e2a0f",
+        "memberId": "miki",
+        "date": "2026-12-21",
+        "slots": [
+            "20:00",
+            "21:00"
+        ]
+    },
+    {
+        "id": "6b2203dc1add7",
+        "memberId": "mutsuking",
+        "date": "2026-12-30",
+        "slots": [
+            "20:00"
+        ]
+    },
+    {
+        "id": "6b2203f01b392",
+        "memberId": "kouichi",
+        "date": "2026-12-28",
+        "slots": [
+            "19:00"
+        ]
+    },
+    {
+        "id": "6b2203fae40fc",
+        "memberId": "kouichi",
+        "date": "2026-12-30",
+        "slots": [
+            "19:00",
+            "20:00",
+            "21:00"
+        ]
+    }
+]

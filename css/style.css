@@ -1,0 +1,399 @@
+.member-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+:root {
+  /* アプリ全体で使う基本の文字色 */
+  --ink: #333333;
+  --paper: #f5f4ef;
+  --pink: #1D3F72;
+  --pink-hover: #15305A;
+  --yellow: #fff9cf;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.page {
+  width: min(100% - 32px, 1040px);
+  margin: 0 auto;
+  padding: 48px 0 80px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  margin-bottom: 0;
+  font-size: clamp(28px, 3vw, 34px);
+  letter-spacing: -0.06em;
+}
+
+.section-heading {
+  margin-bottom: 20px;
+}
+
+.eyebrow {
+  margin-bottom: 6px;
+  color: var(--pink);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+}
+
+.section-heading h2 {
+  font-size: 22px;
+  letter-spacing: -0.04em;
+}
+
+.chance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.chance-card {
+  padding: 24px;
+  border-radius: 24px;
+  background: #fff;
+}
+
+.chance-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.chance-title {
+  font-size: 20px;
+  letter-spacing: -0.04em;
+}
+
+.chance-count {
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--pink);
+  background: #fff;
+  color: var(--pink);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.avatar-grid img {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.chance-details summary {
+  color: #707070;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.member-names {
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: 16px;
+  background: var(--yellow);
+  color: #666;
+  line-height: 1.5;
+}
+
+/* 空き時間登録フォームの見出し */
+.form-page-header {
+  margin-bottom: 32px;
+}
+
+.form-description {
+  max-width: 640px;
+  margin-top: 12px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* フォーム全体を白いカードとしてまとめる */
+.availability-form {
+  display: grid;
+  gap: 32px;
+  padding: 32px;
+  border-radius: 24px;
+  background: #fff;
+}
+
+/* 関連する入力欄をグループ化する */
+.form-fieldset {
+  min-width: 0;
+  border: 0;
+}
+
+.form-fieldset legend,
+.form-label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+/* メンバー選択を横方向へ折り返して並べる */
+.member-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.member-choice,
+.slot-choice {
+  position: relative;
+}
+
+/* 実際のラジオボタンを隠し、labelを選択ボタンとして見せる */
+.member-choice-input,
+.slot-choice-input {
+  position: absolute;
+  opacity: 0;
+}
+
+.member-choice-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px 8px 8px;
+  border: 1px solid #deddd8;
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.member-choice-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* 選択中のメンバーをピンクで目立たせる */
+.member-choice-input:checked + .member-choice-label {
+  border-color: var(--pink);
+  box-shadow: inset 0 0 0 1px var(--pink);
+  background: #fff1f9;
+}
+
+/* キーボード操作時に選択位置を見えるようにする */
+.member-choice-input:focus-visible + .member-choice-label,
+.slot-choice-input:focus-visible + .slot-choice-label {
+  outline: 2px solid var(--pink);
+  outline-offset: 2px;
+}
+
+/* 日付入力欄 */
+.date-input {
+  width: min(100%, 360px);
+  padding: 12px;
+  border: 1px solid #deddd8;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+}
+
+/* 空き時間を選ぶボタン群 */
+.slot-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.slot-choice-label {
+  display: block;
+  min-width: 96px;
+  padding: 12px;
+  border: 1px solid #deddd8;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* 選択中の空き時間を黄色で目立たせる */
+.slot-choice-input:checked + .slot-choice-label {
+  border-color: var(--ink);
+  background: var(--yellow);
+}
+
+/* 予定を保存する主ボタン */
+.submit-button {
+  justify-self: start;
+  padding: 12px 20px;
+  border: 1px solid var(--pink);
+  border-radius: 8px;
+  background: var(--pink);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+/* マウスを重ねたときに少し濃いピンクへ変える */
+.submit-button:hover {
+  border-color: var(--pink-hover);
+  background: var(--pink-hover);
+}
+
+/* 全員の空き時間表エリア */
+.schedule-section {
+  margin-top: 72px;
+}
+
+/* 表の見出しと登録ボタンを横に並べる */
+.schedule-heading-row {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+/* 見出し内では、通常の見出し下余白をなくす */
+.schedule-heading-row .section-heading {
+  margin-bottom: 0;
+}
+
+/* 登録画面へ移動するリンクを、アウトラインボタンとして表示する */
+.register-button {
+  flex-shrink: 0;
+  padding: 12px 16px;
+  border: 1px solid var(--pink);
+  border-radius: 8px;
+  background: var(--pink);
+  color: #fff;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+/* マウスを重ねたときに少し濃いピンクへ変える */
+.register-button:hover {
+  border-color: var(--pink-hover);
+  background: var(--pink-hover);
+}
+
+/* 表だけを横スクロールできるようにする外枠 */
+.schedule-table-wrap {
+  overflow-x: auto;
+  border-radius: 24px;
+  background: #fff;
+}
+
+/* 日付列を固定し、時間帯の列を均等に並べる表 */
+.schedule-table {
+  width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+/* 表のタイトル */
+.schedule-table caption {
+  padding: 20px 24px;
+  text-align: left;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* 表の見出しセルと時間帯セルの共通指定 */
+.schedule-table th,
+.schedule-table td {
+  min-width: 0;
+  height: 88px;
+  padding: 16px;
+  border: 1px solid #deddd8;
+  font-size: 16px;
+  vertical-align: top;
+}
+
+/* 時間帯の見出し行 */
+.schedule-table thead th {
+  height: auto;
+  text-align: center;
+  background: #f0efe9;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* 左端の日付列 */
+.schedule-table tbody th {
+  background: #faf9f5;
+  font-size: 16px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+/* 日付列だけを固定幅にし、残りの幅を3つの時間帯で均等に分ける */
+.schedule-table th:first-child {
+  width: 128px;
+  min-width: 128px;
+}
+
+/* セル内のメンバー画像を折り返して並べる */
+.table-member-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* 表内で使う丸いメンバー画像 */
+.table-member-list img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  /* スマホでは余白を少なくする */
+  .page {
+    width: min(100% - 24px, 1040px);
+    padding-top: 28px;
+  }
+
+  /* スマホでは見出しとボタンを縦に並べる */
+  .schedule-heading-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  /* スマホではボタンを横幅いっぱいにする */
+  .register-button {
+    text-align: center;
+  }
+
+  /* スマホでは選択肢を画面幅に合わせて広げる */
+  .member-choice,
+  .slot-choice {
+    flex: 1 1 auto;
+  }
+
+}
